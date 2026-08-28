@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+  <groupId>com.paymentchain.businessdomain</groupId>
+  <artifactId>businessdomain</artifactId>
+  <versioning>
+    <versions>
+      <version>1.0-SNAPSHOT</version>
+    </versions>
+    <lastUpdated>20260827170650</lastUpdated>
+  </versioning>
+</metadata>

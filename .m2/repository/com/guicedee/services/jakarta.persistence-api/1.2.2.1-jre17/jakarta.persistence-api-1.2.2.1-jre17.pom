@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.guicedee.services</groupId>
+  <artifactId>jakarta.persistence-api</artifactId>
+  <version>1.2.2.1-jre17</version>
+  <name>javax.jpa.api</name>
+  <description>JPMS Module-Info's for a few of the Jakarta Libraries just until they add them in themselves</description>
+  <url>https://jwebmp.com/jakarta.persistence-api</url>
+  <licenses>
+    <license>
+      <name>GPL 3</name>
+      <url>https://www.gnu.org/licenses/gpl-3.0.en.html</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>GedMarc</id>
+      <name>Marc Magon</name>
+      <email>marc.magon@gmail.com</email>
+      <url>https://github.com/GedMarc</url>
+    </developer>
+  </developers>
+  <scm>
+    <url>https://github.com/GedMarc?tab=repositories/dev-kit/jakarta.persistence-api</url>
+  </scm>
+</project>

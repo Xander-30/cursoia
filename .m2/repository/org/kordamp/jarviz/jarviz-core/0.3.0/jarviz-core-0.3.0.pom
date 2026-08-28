@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.kordamp.jarviz</groupId>
+  <artifactId>jarviz-core</artifactId>
+  <version>0.3.0</version>
+  <name>jarviz</name>
+  <description>Jarviz Core</description>
+  <url>https://github.com/kordamp/jarviz</url>
+  <inceptionYear>2022</inceptionYear>
+  <licenses>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://spdx.org/licenses/Apache-2.0.html</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>aalmiray</id>
+      <name>Andres Almiray</name>
+      <url>https://andresalmiray.com/</url>
+      <roles>
+        <role>developer</role>
+      </roles>
+      <properties>
+        <twitter>aalmiray</twitter>
+        <github>aalmiray</github>
+      </properties>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/kordamp/jarviz.git</connection>
+    <developerConnection>scm:git:git@github.com:kordamp/jarviz.git</developerConnection>
+    <url>https://github.com/kordamp/jarviz</url>
+  </scm>
+  <properties/>
+  <dependencies>
+    <dependency>
+      <groupId>info.picocli</groupId>
+      <artifactId>picocli</artifactId>
+      <version>4.7.1</version>
+    </dependency>
+  </dependencies>
+</project>

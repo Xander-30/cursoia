@@ -1,0 +1,12 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[credential "http://10.225.13.14:7071"]
+	provider = generic
+[user]
+	name = Aherrera85
+	email = herreragu@hitss.com
+[http]
+	sslVerify = false

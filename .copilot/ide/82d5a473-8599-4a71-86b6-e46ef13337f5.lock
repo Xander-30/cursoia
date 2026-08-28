@@ -1,0 +1,14 @@
+{
+  "socketPath": "\\\\.\\pipe\\mcp-dbee976d-fd3e-41f9-a5da-25c3a8b3c2d9.sock",
+  "scheme": "pipe",
+  "headers": {
+    "Authorization": "Nonce d6fb0a7f-12de-4362-a455-123436c6843e"
+  },
+  "pid": 8384,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1787949133617,
+  "workspaceFolders": [
+    "c:\\Users\\herreragu\\OneDrive - GLOBAL HITSS\\Documentos\\cursoia"
+  ],
+  "isTrusted": true
+}
